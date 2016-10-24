@@ -17,3 +17,4 @@
 | [smile](https://web.archive.org/web/20160709105703/http://wiki.fasterxml.com/SmileFormatSpec)	| Wikipedia page, but otherwise vanished	| 	| no	| 1:1 json-compatible binary format	| cute name; wtf spec	|
 | [ubjson](http://ubjson.org/)	| 	| nope	| no	| 1:1 json-compatible binary format	| 	|
 | [ValTree](https://github.com/NatWeiss/ValTree)	| nope	| maybe?	| yes	| eff brackets	| its absurdly simple, if nothing else	|
+| [Named Binary Tag](http://minecraft.gamepedia.com/NBT_format)	| 	| 	| no	| 	| 	|
