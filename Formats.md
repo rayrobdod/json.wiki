@@ -19,3 +19,4 @@
 | [ValTree](https://github.com/NatWeiss/ValTree)	| nope	| maybe?	| yes	| yes	| no braces, colons or quotes	| its absurdly simple, if nothing else	|
 | [Named Binary Tag](http://minecraft.gamepedia.com/NBT_format)	| nope	| one breaking change in 5+ years	| no	| should be	| something-minecraft?	| low	|
 | [ucl](https://github.com/vstakhov/libucl)	| low?	| 	| yes	| no: merge duplicate keys	| ???	| slightly terrified; also the conveniences don't help me	|
+| EXI4JSON	| nope	| yes	| no	| yes	| small file size and faster parsing	| W3C is seeing too many nails to use its hammer with	|
