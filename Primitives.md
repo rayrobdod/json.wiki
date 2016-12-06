@@ -6,6 +6,7 @@
 | yaml	| yes	| yes	| yes	| yes	| yes	| [2]	| [3]	| [6]	| 	|
 | ber-ans1	| yes	| yes	| ???	| yes	| yes	| yes	| yes	| [7]	| no	|
 | toml 0.4	| yes	| yes	| no	| no	| yes	| yes	| no	| no	| no	|
+| msdtp	| [9]	| [10]	| no	| yes [11]	| yes	| no	| yes	| [12]	| b-REPEAT	|
 
 ## Notes
 * [1] - tagged value with tag 0 or 1
@@ -16,6 +17,10 @@
 * [6] - uri
 * [7] - integer; some specified as e.g. Int, String, but no registry for other values.
 * [8] - ubjson says "Infinity is represented as null"
+* [9] - treated as identical to a sequence of characters; also ASCII not UNICODE
+* [10] - only supports integers
+* [11] - called EMPTY
+* [12] - int or string; entirely application-defined
 
 ## Questions
 * datetime - Java 8's time library? Would need to admit that Java 7 is End-Of-Life first.
