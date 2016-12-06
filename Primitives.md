@@ -1,11 +1,11 @@
-| 	| String	| Number	| null	| Boolean	| datetime	| bytestr	| tagged	| reference	|
-| ---	| ---	| ---	| ---	| ---	| ---	| ---	| ---	| ---	|
-| json	| yes	| yes	| yes	| yes	| no	| no	| no	| no	|
-| bson	| yes	| yes	| yes	| yes	| yes	| yes	| no	| no	|
-| cbor	| yes	| yes	| yes	| yes	| [1]	| yes	| [5]	| [4]	|
-| yaml	| yes	| yes	| yes	| yes	| [2]	| [3]	| [6]	| 	|
-| ber-ans1	| yes	| yes	| yes	| yes	| yes	| yes	| [7]	| no	|
-| toml 0.4	| yes	| yes	| no	| yes	| yes	| no	| no	| no	|
+| 	| String	| Real Number	| NaN/Inf	| null	| Boolean	| datetime	| bytestr	| tagged	| reference	|
+| ---	| ---	| ---	| ---	| ---	| ---	| ---	| ---	| ---	| ---	|
+| json	| yes	| yes	| no [8]	| yes	| yes	| no	| no	| no	| no	|
+| bson	| yes	| yes	| implicitly yes	| yes	| yes	| yes	| yes	| no	| no	|
+| cbor	| yes	| yes	| yes	| yes	| yes	| [1]	| yes	| [5]	| [4]	|
+| yaml	| yes	| yes	| yes	| yes	| yes	| [2]	| [3]	| [6]	| 	|
+| ber-ans1	| yes	| yes	| ???	| yes	| yes	| yes	| yes	| [7]	| no	|
+| toml 0.4	| yes	| yes	| no	| no	| yes	| yes	| no	| no	| no	|
 
 ## Notes
 * [1] - tagged value with tag 0 or 1
@@ -15,6 +15,8 @@
 * [5] - integer with central registry
 * [6] - uri
 * [7] - integer; some specified as e.g. Int, String, but no registry for other values.
+* [8] - ubjson says "Infinity is represented as null"
 
-
-datetime - Java 8's time library, probably. When I admit that Java 7 is way eol.
+## Questions
+* datetime - Java 8's time library? Would need to admit that Java 7 is End-Of-Life first.
+* Is bytestr the same thing as an array of bytes? ubjson seems to think so.
