@@ -1,9 +1,11 @@
+The primitive/scalar values defined by various formats
+
 | 	| String	| Real Number	| NaN/Inf	| null	| Boolean	| datetime	| bytestr	| tagged	| reference	|
 | ---	| ---	| ---	| ---	| ---	| ---	| ---	| ---	| ---	| ---	|
 | json	| yes	| yes	| no [8]	| yes	| yes	| no	| no	| no	| no	|
 | bson	| yes	| yes	| implicitly yes	| yes	| yes	| yes	| yes	| no	| no	|
 | cbor	| yes	| yes	| yes	| yes	| yes	| [1]	| yes	| [5]	| [4]	|
-| yaml	| yes	| yes	| yes	| yes	| yes	| [2]	| [3]	| [6]	| 	|
+| yaml	| yes	| yes	| yes	| yes	| yes	| [2]	| [3]	| [6]	| yes	|
 | ber-ans1	| yes	| yes	| ???	| yes	| yes	| yes	| yes	| [7]	| no	|
 | toml 0.4	| yes	| yes	| no	| no	| yes	| yes	| no	| no	| no	|
 | msdtp	| [9]	| [10]	| no	| yes [11]	| yes	| no	| yes	| [12]	| b-REPEAT	|
