@@ -9,6 +9,8 @@ The primitive/scalar values defined by various formats
 | ber-ans1	| yes	| yes	| ???	| yes	| yes	| yes	| yes	| [7]	| no	|
 | toml 0.4	| yes	| yes	| no	| no	| yes	| yes	| no	| no	| no	|
 | msdtp	| [9]	| [10]	| no	| yes [11]	| yes	| no	| yes	| [12]	| b-REPEAT	|
+| Bencode	| no	| [10]	| no	| no	| no	| no	| yes	| no	| no	|
+| Amazon Ion	| yes [14]	| yes	| yes	| yes [13]	| yes	| yes	| yes [16]	| [15]	| no	|
 
 ## Notes
 * [1] - tagged value with tag 0 or 1
@@ -23,6 +25,10 @@ The primitive/scalar values defined by various formats
 * [10] - only supports integers
 * [11] - called EMPTY
 * [12] - int or string; entirely application-defined
+* [13] - typed nulls. TYPED NULLS. What is an application supposed to do with a typed null that it wouldn't do with a plain null?
+* [14] - Strings and Symbols are semantically identical, but because of 1:1 requirement are represented separately even in Text Ion
+* [15] - symbol; entirely application-defined
+* [16] - Blob and Clob are semantically identical, but because of 1:1 requirement are represented separately even in Binary Ion
 
 ## Questions
 * datetime - Java 8's time library? Would need to admit that Java 7 is End-Of-Life first.

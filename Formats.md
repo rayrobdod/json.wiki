@@ -1,34 +1,43 @@
-A list of self-describing, key-value pair formats
+A list of self-describing, key-value pair formats.
+
+This strives to lists all known formats in the category, whether I have any interest in implementing them or not.
 
 | name	| popularity	| stable?	| human-readable	| single pass readable	| goal	| my interest	|
 | ----	| ----	| ----	| ----	| ----	| ----	| ----	|
 | [json](http://json.org/)	| dominant	| yes	| yes	| yes	| original flavor	| high	|
 | [bson](http://bsonspec.org/)	| MongoDB	| maybe?	| no	| yes	| database	| cbor is better	|
 | [cbor](http://tools.ietf.org/html/rfc7049)	| many implementations, but no users	| yes	| no	| yes	| small files; small parser	| high	|
-| [yaml](http://yaml.org/)	| very high	| sure	| yes	| ehh?	| more readable json	| effort… Even with it's popularity, just effort.	|
+| [yaml](http://yaml.org/)	| very high	| sure	| yes	| ehh?	| more readable json	| effort…	|
 | [ber-asn1](https://en.wikipedia.org/wiki/X.690#BER_encoding)	| nope	| it's old enough	| ???	| ???	| ???	| none	|
 | [toml](https://github.com/toml-lang/toml)	| many implementations, but one user (rust-cargo)	| versioned	| yes	| no; array of table format	| simple specification	| medium	|
 | [inison](https://github.com/INISON/inison)	| nope	| nope	| yes	| 	| toml w/ tags	| none	|
 | [oli](https://oli-lang.github.io/#/)	| nope	| claims to be beta	| yes	| maybe	| ???	| slightly terrified	|
 | ini	| Windows	| not even documented	| yes	| ???	| something-windows?	| effort…	|
 | [MessagePack](http://msgpack.org/)	| medium (tpp-api)	| yes	| no	| should be	| small files	| cbor is better	|
-| [treeml](http://www.java-gaming.org/topics/treeml-markup-language/37462/view.html)	| nope	| maybe?	| yes	| no: merge duplicate keys	| simpler yaml	| amazed in a root-for-the-underdog sort of way	|
+| [treeml](http://www.java-gaming.org/topics/treeml-markup-language/37462/view.html)	| nope	| maybe?	| yes	| no: merge duplicate keys	| simpler yaml	| root-for-the-underdog	|
 | [hessian](http://hessian.caucho.com/)	| nope	| probably	| no	| no: circular refs	| compact; binary support	| slightly terrified	|
-| [cson](https://github.com/bevry/cson)	| overselling themselves	| maybe?	| yes	| should be	| JSON but for CoffeeScript objects.	| none; also, there's no spec	|
-| [cson](https://github.com/lifthrasiir/cson)	| nope	| repo not touched in months	| yes	| should be	| Handwriting json. Formalizes json parser leniencies	| like, if only to allow the json parser to be super-strict	|
+| [cson](https://github.com/bevry/cson)	| overselling themselves	| maybe?	| yes	| should be	| JSON but for CoffeeScript objects.	| none	|
+| [cson](https://github.com/lifthrasiir/cson)	| nope	| repo not touched in months	| yes	| should be	| human-writable json	| medium	|
 | [smile](https://web.archive.org/web/20160709105703/http://wiki.fasterxml.com/SmileFormatSpec)	| Wikipedia page, but otherwise vanished	| 	| no	| 	| 1:1 json-compatible binary format	| cute name; wtf spec	|
-| [ubjson](http://ubjson.org/)	| nope	| nope	| no	| yes	| 1:1 json-compatible binary format	| medium	|
+| [ubjson](http://ubjson.org/)	| nope	| nope	| no	| yes	| 1:1 json-compatible binary format	| seems simple	|
 | [Named Binary Tag](http://minecraft.gamepedia.com/NBT_format)	| minecraft	| one breaking change in 5+ years	| no	| should be	| something-minecraft?	| low	|
 | [ucl](https://github.com/vstakhov/libucl)	| low?	| 	| yes	| no: merge duplicate keys	| ???	| slightly terrified	|
-| EXI4JSON	| nope	| yes	| no	| yes	| small file size and faster parsing	| When all the W3C has is a hammer :roll_eyes:	|
+| EXI4JSON	| nope	| yes	| no	| yes	| small file size and faster parsing	| ugh	|
 | [MSDTP](https://tools.ietf.org/html/rfc713)	| nope	| yes	| no	| should be	| 	| low	|
 | [HOCON](https://github.com/typesafehub/config/blob/master/HOCON.md)	| lightbend-play	| ???	| yes	| no: merge duplicate keys AND self-referential substitutions	| human-writable json	| ugh	|
-| [Hjson](https://hjson.org/)	| nope	| Maybe	| yes	| should be	| human-writable json	| nice; even has railway diagrams	|
-| [json5](http://json5.org/)	| nope	| ???	| yes	| should be	| human-writable json	| Don't say "no new data types" then add NaN and Inf	| 
-| [lcon](https://github.com/ar-nelson/lcon)	| nope	| repo not touched in years	| technically, yes	| should be	| less-noisy yaml	| I wish they commited and didn't say "all json is valid lcon"	|
+| [Hjson](https://hjson.org/)	| nope	| Maybe	| yes	| should be	| human-writable json	| medium	|
+| [json5](http://json5.org/)	| nope	| ???	| yes	| should be	| human-writable json	| LIARS	|
+| [lcon](https://github.com/ar-nelson/lcon)	| nope	| repo not touched in years	| technically, yes	| should be	| less-noisy yaml	| disapointing	|
+| Bencode	| BitTorrent	| 	| no	| read-only; keys must be sorted	| terse dictionary format	| seems simple	|
+| [Amazon Ion Text](https://amznlabs.github.io/ion-docs/)	| nope	| 	| yes	| should be	| rapid prototyping; Ion Binary transcodable	| none	|
+| [Amazon Ion Binary](https://amznlabs.github.io/ion-docs/)	| nope	| 	| no	| … review symbol tables	| read-efficiency; Ion Text transcodable	| none	|
 
-<!--
+Things that are similar, but not quite similar enough
+
+| name	| popularity	| stable?	| human-readable	| single pass readable	| goal	| why is it not actually a key-value pair format	|
+| ----	| ----	| ----	| ----	| ----	| ----	| ----	|
 | [ValTree](https://github.com/NatWeiss/ValTree)	| nope	| maybe?	| yes	| yes	| no braces, colons or quotes	| its absurdly simple; keys may have both a data and subkeys	|
 | Registration Entries File (*.reg)	| nope	| versioned, at least	| yes	| no: merge duplicate keys	| something-windows?	| keys and values having separate namespaces might be an issue	|
-| Comma Separated Values	| dominant	| not even specified	| yes	| yes	| ???	| Technically a tablular-data format, not a key-value format	|
--->
+| Comma Separated Values	| dominant	| kinda specified	| yes	| yes	| ???	| Technically a tablular-data format, not a key-value format	|
+| www-form-encoded	| http	| "living spec"	| yes	| yes	| 	| has key-values, but isn't nested	|
+| Form-Data	| http	| "living spec"	| no?	| 	| 	| has key-value, but isn't nested; more of a container format anyway	|
