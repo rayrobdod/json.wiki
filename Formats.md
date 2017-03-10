@@ -36,8 +36,8 @@ Things that are similar, but not quite similar enough
 
 | name	| popularity	| stable?	| human-readable	| single pass readable	| goal	| why is it not actually a key-value pair format	|
 | ----	| ----	| ----	| ----	| ----	| ----	| ----	|
-| [ValTree](https://github.com/NatWeiss/ValTree)	| nope	| maybe?	| yes	| yes	| no braces, colons or quotes	| its absurdly simple; keys may have both a data and subkeys	|
-| Registration Entries File (*.reg)	| nope	| versioned, at least	| yes	| no: merge duplicate keys	| something-windows?	| keys and values having separate namespaces might be an issue	|
-| Comma Separated Values	| dominant	| kinda specified	| yes	| yes	| ???	| Technically a tablular-data format, not a key-value format	|
-| www-form-encoded	| http	| "living spec"	| yes	| yes	| 	| has key-values, but isn't nested	|
-| Form-Data	| http	| "living spec"	| no?	| 	| 	| has key-value, but isn't nested; more of a container format anyway	|
+| [ValTree](https://github.com/NatWeiss/ValTree)	| nope	| maybe?	| yes	| yes	| no braces, colons or quotes	| keys may have both a data and subkeys	|
+| Registration Entries File (*.reg)	| nope	| versioned, at least	| yes	| no: merge duplicate keys	| something-windows?	| keys may have both a data and subkeys	|
+| Comma Separated Values	| dominant	| kinda specified	| yes	| yes	| ???	| more of a tabular data format	|
+| www-form-encoded	| http	| "living spec"	| yes	| yes	| 	| no nesting	|
+| Form-Data	| http	| "living spec"	| no?	| 	| 	| no nesting; more of a container format anyway	|
