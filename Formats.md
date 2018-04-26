@@ -31,6 +31,8 @@ This strives to lists all known formats in the category, whether I have any inte
 | Bencode	| BitTorrent	| 	| no	| read-only; keys must be sorted	| terse dictionary format	| seems simple	|
 | [Amazon Ion Text](https://amznlabs.github.io/ion-docs/)	| nope	| 	| yes	| should be	| rapid prototyping; Ion Binary transcodable	| none	|
 | [Amazon Ion Binary](https://amznlabs.github.io/ion-docs/)	| nope	| 	| no	| … review symbol tables	| read-efficiency; Ion Text transcodable	| none	|
+| [Rust Object Notation](https://github.com/ron-rs/ron)	| nope	| rust libs always have major version zero	| yes	| should be	| Can't seem to get over the fact that map's types aren't named	| RON is bad and should feel bad	|
+| [EDN](https://github.com/edn-format/edn)	| nope	| repo not touched in years	| yes	| 	| ¯\_(ツ)_/¯	| 	|
 
 Things that are similar, but not quite similar enough
 
@@ -41,3 +43,5 @@ Things that are similar, but not quite similar enough
 | Comma Separated Values	| dominant	| kinda specified	| yes	| yes	| ???	| more of a tabular data format	|
 | www-form-encoded	| http	| "living spec"	| yes	| yes	| 	| no nesting	|
 | Form-Data	| http	| "living spec"	| no?	| 	| 	| no nesting; more of a container format anyway	|
+
+[Rust Value](https://github.com/behnam/rust-unic) is literally rust code, I do not know why they're calling is a serialization format.
