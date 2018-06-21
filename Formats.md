@@ -16,8 +16,8 @@ This strives to lists all known formats in the category, whether I have any inte
 | [MessagePack](http://msgpack.org/)	| medium (tpp-api)	| yes	| no	| should be	| small files	| cbor is better	|
 | [treeml](http://www.java-gaming.org/topics/treeml-markup-language/37462/view.html)	| nope	| maybe?	| yes	| no: merge duplicate keys	| simpler yaml	| root-for-the-underdog	|
 | [hessian](http://hessian.caucho.com/)	| nope	| probably	| no	| no: circular refs	| compact; binary support	| slightly terrified	|
-| [cson](https://github.com/bevry/cson)	| overselling themselves	| maybe?	| yes	| should be	| JSON but for CoffeeScript objects.	| none	|
-| [cson](https://github.com/lifthrasiir/cson)	| nope	| repo not touched in months	| yes	| should be	| human-writable json	| medium	|
+| [cson](https://github.com/bevry/cson) (Coffee)	| overselling themselves	| maybe?	| yes	| should be	| JSON but for CoffeeScript objects.	| none	|
+| [cson](https://github.com/lifthrasiir/cson) (Cursive)	| nope	| repo not touched in months	| yes	| should be	| human-writable json	| medium	|
 | [smile](https://web.archive.org/web/20160709105703/http://wiki.fasterxml.com/SmileFormatSpec)	| Wikipedia page, but otherwise vanished	| 	| no	| 	| 1:1 json-compatible binary format	| cute name; wtf spec	|
 | [ubjson](http://ubjson.org/)	| nope	| nope	| no	| yes	| 1:1 json-compatible binary format	| seems simple	|
 | [Named Binary Tag](http://minecraft.gamepedia.com/NBT_format)	| minecraft	| one breaking change in 5+ years	| no	| should be	| something-minecraft?	| low	|
@@ -32,7 +32,8 @@ This strives to lists all known formats in the category, whether I have any inte
 | [Amazon Ion Text](https://amznlabs.github.io/ion-docs/)	| nope	| 	| yes	| should be	| rapid prototyping; Ion Binary transcodable	| none	|
 | [Amazon Ion Binary](https://amznlabs.github.io/ion-docs/)	| nope	| 	| no	| … review symbol tables	| read-efficiency; Ion Text transcodable	| none	|
 | [Rust Object Notation](https://github.com/ron-rs/ron)	| nope	| rust libs always have major version zero	| yes	| should be	| Can't seem to get over the fact that map's types aren't named	| RON is bad and should feel bad	|
-| [EDN](https://github.com/edn-format/edn)	| nope	| repo not touched in years	| yes	| 	| ¯\_(ツ)_/¯	| 	|
+| [EDN](https://github.com/edn-format/edn)	| Clojure, maybe?	| repo not touched in years	| yes	| 	| ¯\_(ツ)_/¯	| 	|
+| [eXtensible Data Language](https://aslze.github.io/asl-doc/group___x_d_l.html)	| 	| 	| yes	| 	| ¯\_(ツ)_/¯	| 	|
 
 Things that are similar, but not quite similar enough
 
