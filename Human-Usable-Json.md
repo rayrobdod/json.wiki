@@ -16,7 +16,7 @@ All formats listed here
 | [lcon](https://github.com/ar-nelson/lcon)	| yes	| \# line; \#: block	| no	| yes	| no	| no	| yes	| "yaml-style"	| yes	| no	| none	| no	| inferred everything; whitespace significance	|
 | [rson](http://web.archive.org/web/20160604130020/https://code.google.com/p/rson/wiki/Manual)	| yes	| \# line	| yes	| yes	| no?	| no	| yes	| triple-quoted; '=' delimitered	| yes	| no	| none	| hex; binary; octal; leading '0's; ignored '_'	| whitespace significance	|
 | [hcl](https://github.com/hashicorp/hcl)	| yes	| \# or // line; /* block	| yes	| 	| 	| no	| no	| here document	| yes	| 	| none	| hex; octal	| merge duplicate keys	|
-
+| [jsonc](https://komkom.github.io/)	| yes	| // line; /* block	| no	| no	| unspecified	| no	| yes	| no	| no	| no	| none	| no	| no	|
 
 * metric units refers to kilo, mega, giga, etc. 1kilo == 1000
 * binary units refers to kibi, mebi, gibi, etc. 1kibi == 1024

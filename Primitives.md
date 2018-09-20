@@ -12,6 +12,7 @@ The primitive/scalar values defined by various formats
 | Bencode	| no	| [10]	| no	| no	| no	| no	| yes	| no	| no	|
 | Amazon Ion	| yes [14]	| yes	| yes	| yes [13]	| yes	| yes	| yes [16]	| [15]	| no	|
 | RustON	| yes [18]	| yes	| no	| no	| yes	| no	| no	| [17]	| no	|
+| SAN	| yes	| yes	| yes	| no	| yes	| no	| no	| no	| no	|
 
 ## Notes
 * [1] - tagged value with tag 0 or 1

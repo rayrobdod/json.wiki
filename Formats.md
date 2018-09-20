@@ -34,6 +34,8 @@ This strives to lists all known formats in the category, whether I have any inte
 | [Rust Object Notation](https://github.com/ron-rs/ron)	| nope	| rust libs always have major version zero	| yes	| should be	| Can't seem to get over the fact that map's types aren't named	| RON is bad and should feel bad	|
 | [EDN](https://github.com/edn-format/edn)	| Clojure, maybe?	| repo not touched in years	| yes	| 	| ¯\_(ツ)_/¯	| 	|
 | [eXtensible Data Language](https://aslze.github.io/asl-doc/group___x_d_l.html)	| 	| 	| yes	| 	| ¯\_(ツ)_/¯	| 	|
+| [HashiCorp Configuration Language](https://github.com/hashicorp/hcl)	| 	| 	| yes	| no: merge duplicate keys	| Human writable	| 	|
+| [SAN](https://astrocorp.net/san/versions/v1.0.0/)	| 	| alpha	| yes	| "duplicate keys are strictly prohibited"	| human writable	| There's many odd prohibitations…	|
 
 Things that are similar, but not quite similar enough
 
@@ -46,3 +48,7 @@ Things that are similar, but not quite similar enough
 | Form-Data	| http	| "living spec"	| no?	| 	| 	| no nesting; more of a container format anyway	|
 
 [Rust Value](https://github.com/behnam/rust-unic) is literally rust code, I do not know why they're calling is a serialization format.
+
+XML and [SDLlang](https://sdlang.org/) have a serialization model that includes the concept of attributes which makes it not a key-value format.
+
+I can't tell what [Dhall](https://github.com/dhall-lang/dhall-lang)'s data model is supposed to be.
