@@ -36,6 +36,13 @@ This strives to lists all known formats in the category, whether I have any inte
 | [eXtensible Data Language](https://aslze.github.io/asl-doc/group___x_d_l.html)	| 	| 	| yes	| 	| ¯\_(ツ)_/¯	| 	|
 | [HashiCorp Configuration Language](https://github.com/hashicorp/hcl)	| 	| 	| yes	| no: merge duplicate keys	| Human writable	| 	|
 | [SAN](https://astrocorp.net/san/versions/v1.0.0/)	| 	| alpha	| yes	| "duplicate keys are strictly prohibited"	| human writable	| There's many odd prohibitations…	|
+| [Protocol Buffers](https://developers.google.com/protocol-buffers/)	| decent	|	| no	| yes	| 	|	|
+| [Fleece](https://github.com/couchbaselabs/fleece)	| nope	|	| no	|	| decoding speed	| "Relative byte offsets"	|
+| [Protocol Json](https://github.com/dcodeIO/PSON)	| nope	|	| no	|	| small file size	|	|
+| [Smalltalk Object Notation](https://github.com/svenvc/ston/)	|	|	|	|	|	|	|
+| [Hierarchical_Data_Format](https://portal.hdfgroup.org/display/support/Documentation)	| 	|	|	|	|	|	|
+| [ViliData](https://github.com/Sygmei/ViliData/)	| nope	| No specification	| yes	| 	| "nice and readable"	| 	|
+| [WebSSON](https://pat-laugh.ca/websson-doc/)	| nope	| 	| yes	| probably	| no surprises	| the colon-means-string-equals-means-other is a surprise	|
 
 Things that are similar, but not quite similar enough
 
@@ -52,3 +59,5 @@ Things that are similar, but not quite similar enough
 XML and [SDLlang](https://sdlang.org/) have a serialization model that includes the concept of attributes which makes it not a key-value format.
 
 I can't tell what [Dhall](https://github.com/dhall-lang/dhall-lang)'s data model is supposed to be.
+
+Despite protobuf's split schema, it is self-describing and is eligible. [Nimn](https://github.com/nimndata/spec) has a split schema, like protobuf, but I can't tell whether it is self-describing.
