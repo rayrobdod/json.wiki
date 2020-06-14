@@ -53,6 +53,8 @@ Things that are similar, but not quite similar enough
 | Comma Separated Values	| dominant	| kinda specified	| yes	| yes	| ???	| more of a tabular data format	|
 | www-form-encoded	| http	| "living spec"	| yes	| yes	| 	| no nesting	|
 | Form-Data	| http	| "living spec"	| no?	| 	| 	| no nesting; more of a container format anyway	|
+| [Protocol JSON](https://github.com/dcodeIO/PSON)	| 	| 	| no	| probably	| 	| requires a schema; therefore not self-describing	|
+| [Fleece](https://github.com/couchbaselabs/fleece)	| 	| 	| no	| probably	| 	| requires a schema; therefore not self-describing	|
 
 [Rust Value](https://github.com/behnam/rust-unic) is literally rust code, I do not know why they're calling is a serialization format.
 
