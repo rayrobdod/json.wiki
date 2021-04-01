@@ -43,6 +43,7 @@ This strives to lists all known formats in the category, whether I have any inte
 | [Hierarchical_Data_Format](https://portal.hdfgroup.org/display/support/Documentation)	| 	|	|	|	|	|	|
 | [ViliData](https://github.com/Sygmei/ViliData/)	| nope	| No specification	| yes	| 	| "nice and readable"	| 	|
 | [WebSSON](https://pat-laugh.ca/websson-doc/)	| nope	| 	| yes	| probably	| no surprises	| the colon-means-string-equals-means-other is a surprise	|
+| [Binary ERlang Term](http://bert-rpc.org/)	| github uses it	| 	| no	| 	| "eliminate type-checking and code generation"	| I like type checking and code generation...	|
 
 Things that are similar, but not quite similar enough
 
