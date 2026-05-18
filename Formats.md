@@ -45,6 +45,8 @@ This strives to lists all known formats in the category, whether I have any inte
 | [WebSSON](https://pat-laugh.ca/websson-doc/)	| nope	| 	| yes	| probably	| no surprises	| the colon-means-string-equals-means-other is a surprise	|
 | [Binary ERlang Term](http://bert-rpc.org/)	| github uses it	| 	| no	| 	| "eliminate type-checking and code generation"	| I like type checking and code generation...	|
 | [MAML](https://maml.dev/)	| nope	| v0.1	| yes	|	| "Minimal"	| 	|
+| [Network Object Transfer Arrangement](https://www.crockford.com/nota.html)	| nope	|	| no	| yes	| minimal like json, but no need to be textual	|	|
+| [Word Object Transfer Arrangement](https://www.crockford.com/wota.html)	| nope	|	| no	| yes	| Nota but 64-bit	|	|
 
 Things that are similar, but not quite similar enough
 
